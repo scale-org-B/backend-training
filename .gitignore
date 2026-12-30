@@ -1,0 +1,13 @@
+# Created by .ignore support plugin (hsz.mobi)
+
+target/
+.settings/
+.classpath
+.project
+nb-configuration.xml
+*.iml
+*.log
+spring.log*
+logs/
+.idea/
+doc-files/
